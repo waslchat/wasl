@@ -1,0 +1,22 @@
+{
+  "name": "wasl",
+  "version": "1.0.0",
+  "description": "وصل — تطبيق محادثة فوري بين الناس (real-time chat)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/chat.test.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^25.19.0",
+    "socket.io-client": "^4.7.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

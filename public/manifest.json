@@ -1,0 +1,15 @@
+{
+  "name": "وصل — محادثة فورية",
+  "short_name": "وصل",
+  "description": "تواصل مع الناس لحظة بلحظة",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f1720",
+  "theme_color": "#0f1720",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

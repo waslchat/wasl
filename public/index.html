@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>وصل — محادثة فورية</title>
+<meta name="theme-color" content="#0f1720">
+<meta name="description" content="وصل — تواصل مع الناس لحظة بلحظة">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- شاشة الدخول -->
+<section id="join-screen" class="screen">
+  <div class="card join-card">
+    <h1 class="logo">وَصْل</h1>
+    <p class="tagline">تواصل مع الناس لحظة بلحظة</p>
+    <label for="name-input">اسمك</label>
+    <input id="name-input" type="text" maxlength="30" placeholder="اكتب اسمك" autocomplete="off">
+    <label for="room-input">الغرفة</label>
+    <input id="room-input" type="text" maxlength="30" placeholder="عام" autocomplete="off">
+    <button id="join-btn">ادخل المحادثة</button>
+    <p id="join-error" class="error" hidden></p>
+  </div>
+</section>
+
+<!-- شاشة المحادثة -->
+<section id="chat-screen" class="screen" hidden>
+  <header class="chat-header">
+    <div>
+      <h2 id="room-title">عام</h2>
+      <span id="typing-indicator" class="typing"></span>
+    </div>
+    <div class="members">
+      <span class="members-label">المتصلون:</span>
+      <ul id="members-list"></ul>
+    </div>
+  </header>
+
+  <main id="messages" class="messages" aria-live="polite"></main>
+
+  <form id="msg-form" class="msg-form">
+    <input id="msg-input" type="text" maxlength="1000" placeholder="اكتب رسالتك..." autocomplete="off">
+    <button type="submit" id="send-btn">أرسل</button>
+  </form>
+</section>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="client.js"></script>
+<script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {});</script>
+</body>
+</html>
